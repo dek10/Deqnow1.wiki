@@ -1,0 +1,7 @@
+# Workers Compensation Rates for Independent Contractors
+
+Imagine you’re a[ freelance electrician in Texas](https://deqnow.com/workers-compensation-rates-for-independent-contractors/), finally landing a big subcontracting gig on a new commercial building. You’re excited—until the general contractor asks for proof of [workers](https://deqnow.com/workers-compensation-rates-for-independent-contractors/)’ compensation insurance. [Read More](https://deqnow.com/workers-compensation-rates-for-independent-contractors/)
+
+Without it, the job goes to someone else. This scenario plays out daily for thousands of independent contractors across the [USA.](https://deqnow.com/workers-compensation-rates-for-independent-contractors/) 
+
+[Workers compensation rates for independent contractors](https://deqnow.com/workers-compensation-rates-for-independent-contractors/) can feel like a confusing barrier, especially since most solo operators aren’t legally required to carry coverage for themselves. But understanding these rates—and when you might need to pay them—can open doors to bigger opportunities and provide crucial protection.[ Read More](https://deqnow.com/workers-compensation-rates-for-independent-contractors/)
