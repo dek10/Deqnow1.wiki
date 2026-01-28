@@ -1,0 +1,7 @@
+# Professional Liability Insurance Requirements for Freelance Consultants in Texas
+
+You’re a [freelance IT consultant in Austin](https://deqnow.com/professional-liability-insurance-requirements-for-freelance-consultants-in-texas/), wrapping up a six-month project for a growing [startup](https://deqnow.com/professional-liability-insurance-requirements-for-freelance-consultants-in-texas/). 
+
+You’ve delivered strategic recommendations that the client implements enthusiastically. Months later, the company faces unexpected financial losses and blames your advice for steering them wrong. [Read More](https://deqnow.com/professional-liability-insurance-requirements-for-freelance-consultants-in-texas/)
+
+They sue for negligence, demanding hundreds of thousands in damages. Legal fees alone start piling up [fast—tens](https://deqnow.com/professional-liability-insurance-requirements-for-freelance-consultants-in-texas/) of thousands before you even step into court. Without protection, this could wipe out your savings, your[ business](https://deqnow.com/professional-liability-insurance-requirements-for-freelance-consultants-in-texas/), and your peace of mind. [Read More](https://deqnow.com/professional-liability-insurance-requirements-for-freelance-consultants-in-texas/)
